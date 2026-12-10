@@ -96,6 +96,9 @@ not actually a list of frequent fronters, just a list of members who frequent po
 just bcuz we're using a specific pony doesn't mean a specific person is present
 <br>
 <br>
+doubles f2i we don't care.
+<br>
+<br>
 * alastor (fictive), he/him - fandom dni
 <br>
 * fawn (alastor semi-fictive), he/him or none - fandom dni
@@ -107,6 +110,7 @@ just bcuz we're using a specific pony doesn't mean a specific person is present
 * stanford pines (fictive), he/him - fandom f2i/iwc
 <br>
 * scientist/sci (handplates gaster semi-fictive), he/him/it/its - fandom f2i/iwc
+<img src="https://64.media.tumblr.com/abe1d272fb4cb8071cc251eaefc9c1ba/54cbfbf9e72ea817-0c/s100x200/da190e3d78a09b35517909e3a8651a9a23351c75.pnj">
 <br>
 * excalibur (fell sans semi-fictive), he/him/homophones - fandom iwc
 <br>
