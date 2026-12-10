@@ -96,7 +96,7 @@ not actually a list of frequent fronters, just a list of members who frequent po
 just bcuz we're using a specific pony doesn't mean a specific person is present
 <br>
 <br>
-doubles f2i we don't care.
+doubles f2i we don't care, we're very much our own people
 <br>
 <br>
 * alastor (fictive), he/him - fandom dni
