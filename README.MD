@@ -40,7 +40,13 @@ pony town info
 
 <details>
 <summary>
-about the collective
+the regulars
 </summary>
 </details>
+
+<img src="https://64.media.tumblr.com/a6757707b1721d24250a203628bc32b9/3a54750a4f776dd7-24/s2048x3072/470aca12e60c26676e7ac3fc9aeebe2ff90e997e.pnj" alt="spinal cord themed divider" width="600px">
+
+<br>
+
+<img src="https://64.media.tumblr.com/efda53029b2fd54b040f2e3234af9811/982d833f5ee3dfaa-34/s250x400/15fb2a12f23dd8ef1f9651c79bc35358babce9cc.gifv" width="200px"> <img src="https://64.media.tumblr.com/7e941fd608de122e053623642957008b/fb1bbd7e724ef6b5-06/s250x400/15892cb2532a609f6d9f269f7024ac6c24e0cd91.gifv" width="200px"> <img src="https://64.media.tumblr.com/8bcfe4d9f49a5756f0b5c8a19c35862c/fb1bbd7e724ef6b5-bc/s250x400/da40a6f7109cd3697f9b2e0e2185f7bb2384efb3.gifv" width="200px"> <img src="https://64.media.tumblr.com/5137936d96e2e07f1927f1f6593d7119/fb1bbd7e724ef6b5-66/s250x400/387074b62aa853844705d5009a9daec85a14b93c.gifv" width="200px">
 </div>
