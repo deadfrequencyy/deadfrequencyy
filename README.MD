@@ -64,7 +64,7 @@ no flirting even as a joke no matter how old you are and no matter how close we 
 <br><br>
 if you WS/teabag/whatever me i'll instantly block you fuck off w/ that
 <br><br>
-PLEASE try to not be descriptive abt anything related to sex n stuff. my ocd does not like it and i appreciate not being triggered.
+PLEASE try to not be descriptive abt anything related to sex n stuff. my ocd does not like it and i appreciate not being triggered. (preferably keep EVERYTHING to a minimum really i'm just too tired to say shit most of the time cuz it's trivial)
 <br><br>
 unless we're really close friends, don't ask me questions about my plurality please. and even if we ARE close, don't expect elaborative responses nor responses at all.
 </p>
