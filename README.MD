@@ -89,7 +89,7 @@ other areas i can be found in: outside or inside of the bakery, sth, ut/dr, spaw
 
 <details>
 <summary>
-the regulars
+the regulars (wip)
 </summary>
 <p>
 not actually a list of frequent fronters, just a list of members who frequent pony town in particular.
@@ -99,22 +99,44 @@ just bcuz we're using a specific pony doesn't mean a specific person is present
 doubles f2i we don't care, we're very much our own people
 <br>
 <br>
+<p>
 * alastor (fictive), he/him - fandom dni
-<br>
+</p>
+<hr>
+<p>
 * fawn (alastor semi-fictive), he/him or none - fandom dni
-<br>
+</p>
+<hr>
+<p>
 * sniper (fictive), he/him/he/they - fandom f2i/iwc
-<br>
+</p>
+<hr>
+<p>
 * dyle timesly (fictive), he/him - fandom f2i/iwc
-<br>
+</p>
+<hr>
+<p>
 * stanford pines (fictive), he/him - fandom f2i/iwc
-<br>
+</p>
+<hr>
+<img src="https://64.media.tumblr.com/0b47732639f1a7b06497090ed1aafc19/54cbfbf9e72ea817-36/s500x750/863085be15c63929b2cee1b638230e9ec2f27f9e.gifv" height="100px"> <img src="https://64.media.tumblr.com/cb5729c78ce8fbe2772fb32d451da423/54cbfbf9e72ea817-92/s250x400/ac6acb0b6569bbb119d2f0cb4770483d4db39f0e.gifv" height="100px" <br><br>
+<img src="https://64.media.tumblr.com/abe1d272fb4cb8071cc251eaefc9c1ba/54cbfbf9e72ea817-0c/s100x200/da190e3d78a09b35517909e3a8651a9a23351c75.pnj"> <br>
+<p>
 * scientist/sci (handplates gaster semi-fictive), he/him/it/its - fandom f2i/iwc
-<img src="https://64.media.tumblr.com/abe1d272fb4cb8071cc251eaefc9c1ba/54cbfbf9e72ea817-0c/s100x200/da190e3d78a09b35517909e3a8651a9a23351c75.pnj">
-<br>
+</p>
+<hr>
+<p>
 * excalibur (fell sans semi-fictive), he/him/homophones - fandom iwc
-<br>
+</p>
+<hr>
+<img src="https://64.media.tumblr.com/d6880dc04810cbc8a75df7b09c57ab5e/e5a0f91c189d8b09-4f/s500x750/8bfbf4fc4ea6b122039f71a85d043595fd9d1a5f.pnj" height="100px" <img src="https://64.media.tumblr.com/d0eda044e16722a4a3166e31ce4ec6f5/e5a0f91c189d8b09-49/s250x400/2ef427f5ef9b3646208b575bdbd159c9e8a02fd6.gifv" height="100px"> <br><br>
+<p>
+* quill (shadow t.h. semi-fictive), he/him/it/its - fandom f2i/iwc
+</p>
+<hr>
+<p>
 * neo, any/all - f2i
+</p>
 </p>
 </details>
 
